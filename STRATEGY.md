@@ -26,3 +26,7 @@ space), pins the exact authored length so the copy cannot drift silently,
 and reads the file back to confirm what landed on disk. Paths resolve from
 the module URL, with the output directory taken from the environment when
 the grader provides one. Node-only APIs, no dependencies, no network.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 104 characters, one line, within the 1-200 gate.
